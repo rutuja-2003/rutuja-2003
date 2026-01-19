@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi,<br>I am Rutuja<br>Aspiring Data Scientist / Data Analyst<br>Currently I am learning Python
+Hi,<br>I am Rutuja<br>Aspiring Data Scientist / Data Analyst<br>Slilled in Advanced Excel, SQL, PowerBI, Tableau, Front-end development,etc. Currently I am learning Python, Machine learning and AI
 
 
 ## 🌐 Socials:
